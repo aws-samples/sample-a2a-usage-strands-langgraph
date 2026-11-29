@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+coverage.xml
+
+# Never commit credentials, local environment configuration, or deployment output
+.env
+.env.*
+!.env.example
+deployments/
+
+# Local A2A rehearsal output
+*.a2a.log

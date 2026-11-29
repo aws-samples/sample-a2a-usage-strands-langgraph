@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "a2a-strands-specialist"
+version = "0.1.0"
+description = "Account-free Strands A2A specialist template for AgentCore Runtime."
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "a2a-sdk==0.3.26",
+  "aws-opentelemetry-distro==0.24.0",
+  "bedrock-agentcore[a2a,strands-agents]==1.25.3",
+  "botocore[crt]==1.43.124",
+  "strands-agents==1.64.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
